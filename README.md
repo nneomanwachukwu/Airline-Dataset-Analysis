@@ -22,7 +22,7 @@ This project addresses that challenge by retrieving airline operational data fro
 
 ## Data Source
 
-The analysis is based on airline operational data stored in a PostgreSQL relational database. Rather than working with a pre-exported dataset, the project retrieves the required records using SQL queries before loading them into Python for cleaning, transformation, exploratory analysis, and visualisation.
+The analysis is based on airline operational data stored in a PostgreSQL database. Rather than working with a pre-exported dataset, the project retrieves the required records using SQL queries before loading them into Python for cleaning, transformation, exploratory analysis, and visualisation.
 
 This workflow reflects real-world business analytics, where data is commonly extracted directly from relational databases and prepared for analysis before meaningful insights can be generated.
 
@@ -54,7 +54,7 @@ This workflow reflects real-world business analytics, where data is commonly ext
 
 ## Key Insights
 
-The analysis showed that airline operations were influenced by both temporal and passenger-related factors. Monthly flight distributions revealed fluctuations in traffic volume, while flight status analysis highlighted the proportion of completed, delayed, and cancelled flights as indicators of operational performance. Passenger demographics and country-level distributions provided additional context on customer composition, enabling a broader understanding of travel patterns. Collectively, these insights demonstrate how operational data can be leveraged to support scheduling decisions, performance monitoring, and strategic planning within airline management.
+The analysis showed that airline operations were controlled by both temporal and passenger-related factors. Monthly flight distributions revealed fluctuations in traffic volume, while flight status analysis highlighted the proportion of completed, delayed, and cancelled flights as indicators of operational performance. Passenger demographics and country-level distributions provided additional context on customer composition, enabling a broader understanding of travel patterns. Taken together, these insights demonstrate how operational data can be leveraged to support scheduling decisions, performance monitoring, and strategic planning within airline management.
 
 ## Repository Structure
 
